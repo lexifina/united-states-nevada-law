@@ -1,7 +1,21 @@
 # Statutes of Nevada 1999, Chapter 52
 
-CHAPTER 52, AB 340
+CHAPTER 52
 
-Assembly Bill No. 340–Assemblymen Cegavske, Von Tobel, Berman, Angle, Giunchigliani, de Braga, Buckley, Evans, Ohrenschall, Gibbons, Segerblom, Leslie, McClain, Koivisto, Chowning, Tiffany, Parnell and Freeman
+AN ACT relating to married women; repealing certain obsolete provisions; and providing other matters properly relating thereto.
 
-Joint Sponsors: Senators Wiener, Titus, Carlton, O’Connell and Mathews
+[Approved April 27, 1999]
+
+THE PEOPLE OF THE STATE OF NEVADA, REPRESENTED IN
+
+SENATE AND ASSEMBLY, DO ENACT AS FOLLOWS:
+
+Section 1. NRS 111.110, 111.245, 133.030, 138.030 and 139.020 are hereby repealed.
+
+Sec. 2. This act becomes effective upon passage and approval.
+
+________
+
+…………………………………………………………………………………………………………………
+
+ê 1999 Statutes of Nevada, Page 128 ê
