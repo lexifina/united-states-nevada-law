@@ -1,0 +1,17 @@
+# MINIMUM RECORDS RETENTION SCHEDULES
+
+MINIMUM RECORDS RETENTION SCHEDULES
+
+ADOPTED
+
+BY THE
+
+SUPREME COURT OF NEVADA
+
+____________
+
+Effective August 22, 1988
+
+and Including
+
+Amendments Through September 29, 2023
