@@ -1,0 +1,17 @@
+{
+  "corpus": "us/nevada/acts",
+  "path": "united-states/nevada/acts",
+  "name": "Nevada law: the constitution, the code, session laws, the administrative code, the register, court rules, executive orders and city codes",
+  "label": "Nevada law",
+  "language": "en",
+  "code": "US-NV",
+  "coverage": "12,819 dated versions of 60,686 files from 1953-01-01 to 2026-12-01: constitution 220 files; code 49,183 files; session laws 9,369 files, 1977-2026; administrative code 413 files; register 1,378 files, 1998-2026; court rules 41 files; executive orders 29 files; city codes (2 cities) 53 files",
+  "history": "in-force",
+  "history_from": "1953-01-01",
+  "record_to": "2026-12-01",
+  "checked_on": "2026-12-01",
+  "in_force_trailer": "In-force",
+  "publisher": "Nevada Legislature, Legislative Counsel Bureau (leg.state.nv.us), via the Internet Archive",
+  "future_branch": "future",
+  "record_note": "Publisher: Nevada Legislature, Legislative Counsel Bureau (leg.state.nv.us), via the Internet Archive. Lexifina's US acquisition run of 2026-11-30 to 2026-12-01 added versions to this record (most of its session laws, rules, register, court-rule and city-code files): one commit per legal document version, dated by its In-force trailer, with In-force-basis saying where the date comes from and Source naming the page; copies taken from a secondary publisher say so in the author ('(secondary copy)') and the commit notes."
+}
